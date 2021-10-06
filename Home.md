@@ -1,7 +1,9 @@
 # Road Map & Planned Features
 
 ### Redstone Integration
-Allow the user to have certain Stargate events to trigger redstone signals. As an example emit a redstone signal when a chevron is dialed.
+Allow the user to have certain Stargate events to trigger redstone signals. As an example emit a redstone signal when a chevron is dialed. Will also allow AGS to receive a redstone signal to trigger an action. An example would be closing an iris* with a button on a wall.
+
+*(Iris/Shield Automation will be required)
 ***
 ### Iris /  Shield Automation
 Have the user set up the closing and opening of the Iris/Shield when certain events happen. Some examples would be closing the iris when there is an incoming wormhole or when a redstone* signal is received, and opening the iris when a GDO signal** is received.  
