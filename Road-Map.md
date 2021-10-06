@@ -1,4 +1,4 @@
-# Road Map
+# Planned Features
 
 ### Redstone Integration
 Allow the user to have certain Stargate events to trigger redstone signals. As an example emit a redstone signal when a chevron is dialed.
