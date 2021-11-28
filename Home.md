@@ -7,6 +7,7 @@ Allow the user to have certain Stargate events to trigger redstone signals. As a
 ***
 ### Iris /  Shield Automation
 (Partial Implemented)
+
 Have the user set up the closing and opening of the Iris/Shield when certain events happen. Some examples would be closing the iris when there is an incoming wormhole or when a redstone* signal is received, and opening the iris when a GDO signal** is received.  
 
 *(Redstone Integration feature will be required)  
